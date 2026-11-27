@@ -1,0 +1,11 @@
+{
+  "_note": "Illustrative demo data. These values override the matching [data-course] text when served over http(s). Also update the defaults and FAQ answers in index.html (used without JavaScript and by crawlers).",
+  "name": "Professional Cake Making & Decoration",
+  "duration": "3 Days",
+  "format": "In-person workshop",
+  "level": "Beginner-friendly",
+  "location": "Chlef, Algeria",
+  "startDate": "December 15, 2026",
+  "price": "8,500",
+  "currency": "DZD"
+}
